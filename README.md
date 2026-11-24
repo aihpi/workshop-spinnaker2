@@ -7,6 +7,25 @@ Material of a 3-hour hands-on workshop on the SpiNNaker2 neuromorphic chip, for 
 
 ![Workshop: Neuromorphic computing, programming spiking neural networks on SpiNNaker2](00_aisc/img/title.webp)
 
+## Prerequisites
+
+You need no prior knowledge of spiking networks, neuromorphic hardware or SpiNNaker2: the workshop introduces them. You should be comfortable with the following:
+
+- reading and changing Python and NumPy code in Jupyter notebooks
+- the basics of training a neural network: layers, weights, a loss function and a training loop
+- reading short PyTorch code; in notebooks 03 and 04 you change parameters of a training run, but you write no training code yourself
+
+What you need on your computer depends on your setup (see the next section):
+
+| | Laptop (Brian2 simulator) | HPI cluster (SpiNNaker2 chips) |
+|---|---|---|
+| Account | none | HPI cluster account with the Scientific Compute VPN and SSH access |
+| Operating system | Linux, macOS 14 or newer on Apple silicon, or Windows with WSL; Macs with an Intel processor are not supported | any system that runs VS Code |
+| Software | git, uv, VS Code with the Jupyter extension | VS Code with the extensions Remote - SSH, Python and Jupyter |
+| Free disk space | about 3 GB | about 3 GB in your cluster home directory |
+
+Neither setup needs a GPU: the workshop uses PyTorch for the CPU. The [getting-started guides](https://github.com/aihpi/workshop-getting-started) explain how to install git, uv, VS Code and WSL.
+
 ## Which setup?
 
 | You have | Guide | During the workshop |
